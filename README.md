@@ -1,3 +1,6 @@
+![Python Version](https://img.shields.io/badge/python-3.8%2B-blue?style=for-the-badge&logo=python)
+![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macos-lightgrey?style=for-the-badge)
 # 🚀 Asynchronous System Architecture Telemetry Engine
 
 An enterprise-grade, multithreaded system monitoring solution built in Python. This engine captures high-fidelity hardware metrics asynchronously, enforces thread-safe persistence into a local SQLite database, and exposes a real-time CLI analytics dashboard.
